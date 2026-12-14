@@ -1,0 +1,32 @@
+{
+  "version": "v1",
+  "date": "2026-12-03",
+  "cases": 26,
+  "core": [
+    "N01",
+    "N04",
+    "C03",
+    "C05",
+    "K01",
+    "K03",
+    "T01",
+    "T07"
+  ],
+  "repetitions": 3,
+  "pass1_is_first_repetition": true,
+  "total_runs": 84,
+  "model": "deepseek-chat",
+  "temperature": 0.2,
+  "max_output_tokens": 4096,
+  "max_calls_per_case": 8,
+  "seconds_per_case": 240,
+  "stop_usd": 0.9,
+  "target_usd": [
+    0.2,
+    0.6
+  ],
+  "response_cache": false,
+  "decision_cache": false,
+  "seed": 0,
+  "confirmation_script": "Confirm first pending plan without edits only when case.confirm=true; no hidden checks or scores supplied. ReAct may voluntarily request confirmation; no enforcement before tools."
+}

@@ -1,0 +1,406 @@
+[
+  {
+    "id": "delta_variance",
+    "feature": "delta_q_variance",
+    "aliases": [
+      "log_var_delta",
+      "ΔQ(V)方差",
+      "差分容量方差"
+    ],
+    "direction": "increase",
+    "chemistry": [
+      "LFP"
+    ],
+    "mechanism": "早期放电曲线形状变化增强；MATR 数据中与较短总寿命相关。此统计量不是析锂的唯一物理标志。",
+    "association": "寿命预测统计关联",
+    "boundary": "适用于论文 LFP/石墨快充样本；不可从方差或 SHAP 正号直接判定析锂。",
+    "doc_id": "severson2019",
+    "page": 3,
+    "anchor": "correlation coefficient"
+  },
+  {
+    "id": "delta_minimum",
+    "feature": "delta_q_minimum",
+    "aliases": [
+      "min_delta",
+      "ΔQ(V)最小值"
+    ],
+    "direction": "decrease",
+    "chemistry": [
+      "LFP"
+    ],
+    "mechanism": "最小值更负表示某电压处后期相对早期放电容量差更负；是曲线变化的统计特征。",
+    "association": "早期退化特征候选",
+    "boundary": "原文按预测能力选择统计量而非唯一物理意义；方向与寿命的关系需要数据验证。",
+    "doc_id": "severson2019",
+    "page": 4,
+    "anchor": "minimum, mean and variance"
+  },
+  {
+    "id": "delta_mean",
+    "feature": "delta_q_mean",
+    "aliases": [
+      "mean_delta",
+      "ΔQ(V)均值"
+    ],
+    "direction": "decrease",
+    "chemistry": [
+      "LFP"
+    ],
+    "mechanism": "均值降低表示统一电压网格上的平均容量差降低，可能综合容量损失与曲线形状变化。",
+    "association": "放电曲线变化",
+    "boundary": "单凭均值不能区分 LLI、LAM 或极化；不得解释成确定故障。",
+    "doc_id": "severson2019",
+    "page": 4,
+    "anchor": "predictive ability, not their physical meaning"
+  },
+  {
+    "id": "capacity_fade",
+    "feature": "discharge_capacity",
+    "aliases": [
+      "放电容量",
+      "capacity",
+      "capacity_late"
+    ],
+    "direction": "decrease",
+    "chemistry": [
+      "general"
+    ],
+    "mechanism": "可循环锂损失与活性材料损失等多种路径可减少可用容量。",
+    "association": "容量衰减／SOH 降低",
+    "boundary": "需控制温度、倍率、截止电压；容量降低不唯一对应某一机制。",
+    "doc_id": "edge2021degradation",
+    "page": 4,
+    "anchor": "capacity fade"
+  },
+  {
+    "id": "resistance_rise",
+    "feature": "internal_resistance",
+    "aliases": [
+      "内阻",
+      "resistance"
+    ],
+    "direction": "increase",
+    "chemistry": [
+      "general"
+    ],
+    "mechanism": "SEI 生长、孔隙堵塞、电解液损失和导电通路退化均可能增加阻抗并降低功率能力。",
+    "association": "功率衰减／极化增加",
+    "boundary": "比较相同 SOC、温度和测试频率，不能将所有阻抗增长归为 SEI。",
+    "doc_id": "edge2021degradation",
+    "page": 4,
+    "anchor": "impedance increase"
+  },
+  {
+    "id": "high_temperature",
+    "feature": "cell_temperature",
+    "aliases": [
+      "电芯温度",
+      "温度异常"
+    ],
+    "direction": "increase",
+    "chemistry": [
+      "general"
+    ],
+    "mechanism": "高温会加快 SEI 等副反应与退化；充放电自发热也可能是正常工况结果。",
+    "association": "加速老化风险",
+    "boundary": "温度须与环境、负载及散热能力共同解释，不能直接判为热失控。",
+    "doc_id": "edge2021degradation",
+    "page": 11,
+    "anchor": "SEI grows more rapidly"
+  },
+  {
+    "id": "cold_plating",
+    "feature": "charging_temperature",
+    "aliases": [
+      "充电温度",
+      "低温充电"
+    ],
+    "direction": "decrease",
+    "chemistry": [
+      "LFP",
+      "NCM",
+      "NCA"
+    ],
+    "mechanism": "低温充电会减慢主要嵌锂反应，即使中等充电倍率也可能增加析锂风险。",
+    "association": "析锂／可循环锂损失风险",
+    "boundary": "限石墨等可发生析锂的嵌锂负极；不能直接外推至 LTO，不以温度或 SHAP 符号单独判定析锂。风险需结合倍率、SOC 和电芯设计。",
+    "doc_id": "edge2021degradation",
+    "page": 5,
+    "anchor": "temperatures slow down the main intercalation reaction",
+    "supporting_sources": [
+      {
+        "doc_id": "edge2021degradation",
+        "page": 6,
+        "anchor": "below-freezing temperatures",
+        "section": "Lithium plating — continuation"
+      }
+    ]
+  },
+  {
+    "id": "fast_charge",
+    "feature": "charging_current",
+    "aliases": [
+      "充电倍率",
+      "充电电流",
+      "C-rate"
+    ],
+    "direction": "increase",
+    "chemistry": [
+      "LFP",
+      "NCM",
+      "NCA"
+    ],
+    "mechanism": "快充时较高电解液电位可使析锂副反应相对主要嵌锂反应更快，增加析锂风险；高电流只是风险条件，并非析锂真值。",
+    "association": "快充析锂风险",
+    "boundary": "限石墨等嵌锂负极的快充情形；不泛指正极机理，不给跨体系通用倍率阈值，需结合温度、SOC 与设计。",
+    "doc_id": "edge2021degradation",
+    "page": 5,
+    "anchor": "high electrolyte potential increases",
+    "supporting_sources": [
+      {
+        "doc_id": "edge2021degradation",
+        "page": 14,
+        "anchor": "Lithium plating",
+        "section": "Table 3 — high-current plating risk"
+      }
+    ]
+  },
+  {
+    "id": "sei_growth",
+    "feature": "sei_thickness",
+    "aliases": [
+      "SEI厚度",
+      "SEI growth"
+    ],
+    "direction": "increase",
+    "chemistry": [
+      "general"
+    ],
+    "mechanism": "持续 SEI 形成将可循环锂固定在界面膜内并消耗电解液；离子传输受限、孔道阻塞等效应可增加电芯阻抗。",
+    "association": "LLI／阻抗增长",
+    "boundary": "适用于石墨等形成 SEI 的负极；正常条件下 LTO 通常不形成 SEI（低于约 1 V 的异常电位条件例外）。SEI 厚度不是 MATR 统计特征直接测量值，不能由 SHAP 贡献方向判定 SEI 增长。",
+    "doc_id": "edge2021degradation",
+    "page": 5,
+    "anchor": "cyclable lithium being trapped within the SEI",
+    "supporting_sources": [
+      {
+        "doc_id": "edge2021degradation",
+        "page": 10,
+        "anchor": "causes LLI",
+        "section": "Negative feedback"
+      }
+    ]
+  },
+  {
+    "id": "lithium_inventory",
+    "feature": "cyclable_lithium",
+    "aliases": [
+      "可循环锂",
+      "LLI"
+    ],
+    "direction": "decrease",
+    "chemistry": [
+      "general"
+    ],
+    "mechanism": "可在正负极间迁移的锂减少，改变电极配平与容量。",
+    "association": "锂库存损失",
+    "boundary": "LLI 是退化模式，不是唯一反应机制。",
+    "doc_id": "edge2021degradation",
+    "page": 4,
+    "anchor": "loss of lithium inventory"
+  },
+  {
+    "id": "active_material",
+    "feature": "active_material_fraction",
+    "aliases": [
+      "活性材料比例",
+      "LAM"
+    ],
+    "direction": "decrease",
+    "chemistry": [
+      "general"
+    ],
+    "mechanism": "参与电化学反应的有效材料减少，改变电极容量和 OCV 特征。",
+    "association": "活性材料损失",
+    "boundary": "应区分正负极；裂纹未必均导致电接触隔离。",
+    "doc_id": "edge2021degradation",
+    "page": 4,
+    "anchor": "active material (LAM)"
+  },
+  {
+    "id": "particle_crack",
+    "feature": "particle_cracking",
+    "aliases": [
+      "颗粒开裂"
+    ],
+    "direction": "increase",
+    "chemistry": [
+      "general"
+    ],
+    "mechanism": "裂纹可扰乱颗粒电接触并暴露新表面；在可形成 SEI 的负极，新表面可促进额外 SEI 形成。严重碎裂使活性材料脱离电接触时才进一步形成活性材料损失（LAM）。",
+    "association": "SEI 增长与衰减耦合",
+    "boundary": "一般裂纹不等同于严重粉化或 LAM；SEI 关联限相应负极材料，正常 LTO 不直接套用。正负极裂纹后果与材料有关；需要形貌或其他独立证据，容量特征和 SHAP 符号不是裂纹测量。",
+    "doc_id": "edge2021degradation",
+    "page": 8,
+    "anchor": "Electrode pulverisation",
+    "supporting_sources": [
+      {
+        "doc_id": "edge2021degradation",
+        "page": 5,
+        "anchor": "open up new surfaces for new SEI formation",
+        "section": "SEI layer growth — Links to other mechanisms"
+      }
+    ]
+  },
+  {
+    "id": "ncm_structure",
+    "feature": "positive_electrode_delithiation",
+    "aliases": [
+      "正极脱锂程度"
+    ],
+    "direction": "increase",
+    "chemistry": [
+      "NCM"
+    ],
+    "mechanism": "高度脱锂时层状正极可能向尖晶石／岩盐相转变并释氧。",
+    "association": "正极结构退化与热风险",
+    "boundary": "此条面向层状 NCM，不能套用 LFP 正极。",
+    "doc_id": "edge2021degradation",
+    "page": 6,
+    "anchor": "delithiated layered NMC"
+  },
+  {
+    "id": "ica_peak",
+    "feature": "ica_peak_height",
+    "aliases": [
+      "ICA峰高",
+      "dQ/dV峰高"
+    ],
+    "direction": "decrease",
+    "chemistry": [
+      "NCM"
+    ],
+    "mechanism": "正极活性材料损失可伴随 ICA 峰压低、漂移或展宽。",
+    "association": "正极退化的诊断候选",
+    "boundary": "峰对应依赖化学体系、SOC 窗口及倍率；不把任何峰下降都等同 LAM。",
+    "doc_id": "edge2021degradation",
+    "page": 12,
+    "anchor": "peak depression"
+  },
+  {
+    "id": "overcharge_voltage",
+    "feature": "charging_voltage",
+    "aliases": [
+      "充电电压"
+    ],
+    "direction": "above_specification",
+    "chemistry": [
+      "general"
+    ],
+    "mechanism": "超出制造商规定的充电电压上限可能导致过充；过充可伴随电解液分解、金属溶解和正极相变等退化。",
+    "association": "过充故障风险",
+    "boundary": "上限以具体电芯规格为准；正常充电电压上升不等于过充，后续反应依材料与工况而异，不能据统计风险分数宣称热失控已发生。",
+    "doc_id": "tran2020faultalgo",
+    "page": 5,
+    "anchor": "exceed the upper and lower voltage limits",
+    "supporting_sources": [
+      {
+        "doc_id": "tran2020faultalgo",
+        "page": 3,
+        "anchor": "The overcharged cathode suffers from electrolyte decomposition",
+        "section": "2.1.1 Overcharge"
+      }
+    ]
+  },
+  {
+    "id": "overdischarge_voltage",
+    "feature": "terminal_voltage",
+    "aliases": [
+      "端电压"
+    ],
+    "direction": "below_specification",
+    "chemistry": [
+      "general"
+    ],
+    "mechanism": "过放条件可导致负极铜集流体溶解与后续内短路风险。",
+    "association": "过放／集流体腐蚀",
+    "boundary": "与规格下限和测量可靠性核对；瞬时压降不能唯一判定铜溶解。",
+    "doc_id": "tran2020faultalgo",
+    "page": 3,
+    "anchor": "oxidize to Cu2+"
+  },
+  {
+    "id": "thermal_rise",
+    "feature": "cell_temperature",
+    "aliases": [
+      "电芯温度",
+      "温度异常"
+    ],
+    "direction": "rapid_increase",
+    "chemistry": [
+      "general"
+    ],
+    "mechanism": "短路或其他放热反应与散热不足可能引发温升；产热超过散热时存在热失控风险。",
+    "association": "热异常／安全诊断",
+    "boundary": "这是离线风险线索，不能据此输出现场安全许可。",
+    "doc_id": "tran2020faultalgo",
+    "page": 4,
+    "anchor": "heat cannot escape as rapidly"
+  },
+  {
+    "id": "sensor_bias",
+    "feature": "sensor_bias_magnitude",
+    "aliases": [
+      "传感器偏差",
+      "sensor bias"
+    ],
+    "direction": "increase",
+    "chemistry": [
+      "general"
+    ],
+    "mechanism": "电压、电流或温度传感器偏差会使状态估计和 BMS 控制失准，可诱发过充过放等问题。",
+    "association": "传感器故障／状态估计误差",
+    "boundary": "需冗余测量或模型残差验证；真实工况变化不等于传感器故障。",
+    "doc_id": "tran2020faultalgo",
+    "page": 5,
+    "anchor": "inaccurate estimation of SOC"
+  },
+  {
+    "id": "cooling_loss",
+    "feature": "cooling_capacity",
+    "aliases": [
+      "散热能力"
+    ],
+    "direction": "decrease",
+    "chemistry": [
+      "general"
+    ],
+    "mechanism": "冷却系统失效降低热量移出能力，引起过热及热失控风险。",
+    "association": "冷却系统故障",
+    "boundary": "与环境温度和电流负荷联合判断，不直接推断电化学老化模式。",
+    "doc_id": "tran2020faultalgo",
+    "page": 5,
+    "anchor": "fails to provide adequate cooling"
+  },
+  {
+    "id": "plated_lithium",
+    "feature": "plated_lithium_amount",
+    "aliases": [
+      "析出锂量",
+      "lithium plating"
+    ],
+    "direction": "increase",
+    "chemistry": [
+      "LFP",
+      "NCM",
+      "NCA"
+    ],
+    "mechanism": "析出金属锂可与电解液反应生成 SEI，部分变为失联死锂，枝晶还可能刺穿隔膜。",
+    "association": "LLI／潜在内短路",
+    "boundary": "石墨负极适用；析锂含可逆和不可逆部分，ΔQ 方差不能唯一识别它。",
+    "doc_id": "edge2021degradation",
+    "page": 6,
+    "anchor": "dead lithium"
+  }
+]

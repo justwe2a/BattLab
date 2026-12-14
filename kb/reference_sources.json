@@ -1,0 +1,487 @@
+{
+  "schema_version": 1,
+  "updated_date": "2026-11-25",
+  "note": "Supplement and correct retrieval locations without rewriting the user's original manifest.csv. Versions in paper URLs follow the design review; mutable official pages are retrieval snapshots.",
+  "overrides": {
+    "zhang2025ace": {
+      "urls": [
+        "https://arxiv.org/pdf/2510.04618v3"
+      ]
+    },
+    "zhang2025dgm": {
+      "urls": [
+        "https://arxiv.org/pdf/2505.22954v3"
+      ]
+    },
+    "severson2019": {
+      "urls": [
+        "https://web.mit.edu/braatzgroup/Severson_NatureEnergy_2019.pdf"
+      ]
+    },
+    "wang2024xjtu": {
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11109204/fullTextXML"
+      ],
+      "kind": "xml",
+      "version_note": "Full-text JATS XML from Europe PMC; PDF access unavailable in this retrieval. Figures are referenced, not downloaded."
+    },
+    "okane2022model": {
+      "urls": [
+        "https://arxiv.org/pdf/2112.02037"
+      ],
+      "version_note": "Author preprint; not asserted identical to journal version."
+    },
+    "tran2020faultalgo": {
+      "urls": [
+        "https://mdpi-res.com/d_attachment/algorithms/algorithms-13-00062/article_deploy/algorithms-13-00062.pdf"
+      ]
+    },
+    "review2026largemodels": {
+      "authors": "Jiale Liu; Huan Wang; Weicheng Wang; Rong Zhu; Qiqi Wang; Min Xie",
+      "identity_source": "https://arxiv.org/abs/2608.26111",
+      "identity_review": "landing_metadata_checked"
+    },
+    "phmforge2026": {
+      "authors": "Yusheng Li; Tianjun Feng; Yunfeng Chen; Chun-Yi Tsai; Yihan Sun; Ayan Das; Kaoutar El Maghraoui; Shuxin Lin; Dhaval Patel",
+      "identity_source": "https://arxiv.org/abs/2604.01532",
+      "identity_review": "landing_metadata_checked"
+    },
+    "innovation2024trmodel": {
+      "authors": "Gongquan Wang; Ping Ping; Depeng Kong; Rongqi Peng; Xu He; Yue Zhang; Xinyi Dai; Jennifer Wen",
+      "identity_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11089405/",
+      "identity_review": "landing_metadata_checked",
+      "kind": "xml",
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11089405/fullTextXML"
+      ],
+      "version_note": "Full-text JATS XML from Europe PMC; PDF access unavailable in this retrieval. Figures are referenced, not downloaded."
+    },
+    "liu2026batteryfault": {
+      "urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026/file/0d781fa5f639bf2caf728a68e9678362-Paper-Conference.pdf"
+      ]
+    },
+    "birkl2017diagnostics": {
+      "urls": [
+        "https://ora.ox.ac.uk/objects/uuid%3A6cdba750-3924-4ca4-8b49-2fcff51641e2/files/m22e8f56c43c71d774f84e96a7f1a0097"
+      ]
+    },
+    "librain2026": {
+      "title": "LiBrain: LLM-Powered Li-ion Battery Diagnostics with Time-Series-Aware Retrieval-Augmented Framework for E-bikes",
+      "authors": "Zhao Li; Zixin Lin; Donghui Ding; Yichen Zhong; Biao Wang; Haitao Xu; Peng Cai",
+      "urls": [
+        "https://ojs.aaai.org/index.php/AAAI/article/download/41439/45400"
+      ],
+      "identity_review": "publisher_title_and_authors_checked",
+      "identity_source": "https://ojs.aaai.org/index.php/AAAI/article/download/41439/45400"
+    },
+    "edge2021degradation": {
+      "urls": [
+        "https://research-information.bris.ac.uk/ws/files/286803843/Full_text_PDF_final_published_version_.pdf"
+      ]
+    },
+    "ma2022hust": {
+      "urls": [
+        "https://pdfs.semanticscholar.org/7f2c/278f133f79822548f929b736cdaa35d8a20f.pdf"
+      ],
+      "version_note": "Publisher PDF mirrored by Semantic Scholar; verify title and DOI in the document."
+    },
+    "zhang2023evfault": {
+      "kind": "xml",
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10517941/fullTextXML"
+      ],
+      "version_note": "Full-text JATS XML from Europe PMC; PDF access unavailable in this retrieval. Figures are referenced, not downloaded."
+    },
+    "zhu2022tongji": {
+      "kind": "xml",
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9046220/fullTextXML"
+      ],
+      "version_note": "Full-text JATS XML from Europe PMC; PDF access unavailable in this retrieval. Figures are referenced, not downloaded."
+    },
+    "zhang2020eis": {
+      "kind": "xml",
+      "urls": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7136228/fullTextXML"
+      ],
+      "version_note": "Full-text JATS XML from Europe PMC; PDF access unavailable in this retrieval. Figures are referenced, not downloaded."
+    },
+    "he2022dynvae": {
+      "title": "EVBattery: A Large-Scale Electric Vehicle Dataset for Battery Health and Capacity Estimation",
+      "authors": "Haowei He et al.",
+      "urls": [
+        "https://arxiv.org/pdf/2201.12358v3"
+      ],
+      "identity_review": "PDF_title_and_version_checked",
+      "identity_source": "kb/raw/he2022dynvae.pdf",
+      "version_note": "Original manifest named an earlier version. This archived later version has a changed title; the earlier version is separately archived."
+    },
+    "feng2024gpt4battery": {
+      "title": "Adapting Amidst Degradation: Cross Domain Li-ion Battery Health Estimation via Physics-Guided Test-Time Training",
+      "authors": "Yuyuan Feng; Guosheng Hu; Xiaodong Li; Zhihong Zhang",
+      "urls": [
+        "https://arxiv.org/pdf/2402.00068v3"
+      ],
+      "identity_review": "PDF_title_and_version_checked",
+      "identity_source": "kb/raw/feng2024gpt4battery.pdf",
+      "version_note": "Original manifest named an earlier version. This archived later version has a changed title; the earlier version is separately archived."
+    },
+    "yang2025rdagent": {
+      "title": "R&D-Agent: An LLM-Agent Framework Towards Autonomous Data Science",
+      "authors": "Xu Yang; Xiao Yang; Shikai Fang; Yifei Zhang; Jian Wang; Bowen Xian; Qizheng Li; Jingyuan Li; Minrui Xu; Yuante Li; Haoran Pan; Yuge Zhang; Weiqing Liu; Yelong Shen; Weizhu Chen; Jiang Bian",
+      "urls": [
+        "https://arxiv.org/pdf/2505.14738v2"
+      ],
+      "identity_review": "PDF_title_and_version_checked",
+      "identity_source": "kb/raw/yang2025rdagent.pdf",
+      "version_note": "Original manifest named an earlier version. This archived later version has a changed title; the earlier version is separately archived."
+    },
+    "arxiv2024modelfault": {
+      "authors": "Yiming Xu; Xiaohua Ge; Ruohan Guo; Weixiang Shen",
+      "identity_review": "PDF_title_and_authors_checked",
+      "identity_source": "kb/raw/arxiv2024modelfault.pdf"
+    },
+    "vbfdd2026": {
+      "authors": "Joey Chan; Zhen Chen; Ershun Pan",
+      "identity_review": "PDF_title_and_authors_checked",
+      "identity_source": "kb/raw/vbfdd2026.pdf"
+    },
+    "dai2025thermal": {
+      "urls": [
+        "https://www.sciencedirect.com/science/article/pii/S2949821X24000917/pdfft?isDTMRedir=true&download=true"
+      ],
+      "identity_source": "https://doi.org/10.1016/j.nxener.2024.100186",
+      "doi": "10.1016/j.nxener.2024.100186"
+    },
+    "mckerracher2021tr": {
+      "urls": [
+        "https://advanced.onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aesr.202000059",
+        "https://eprints.soton.ac.uk/448068/1/aesr.202000059.pdf"
+      ]
+    },
+    "tuncel2025llmsoh": {
+      "urls": [
+        "https://ntu-repository.worktribe.com/OutputFile/2462788"
+      ],
+      "landing_url": "https://ntu-repository.worktribe.com/output/2462788",
+      "doi": "10.1016/j.egyr.2025.05.027",
+      "venue": "Energy Reports",
+      "version_note": "Original institutional record migrated to Worktribe; retrieve the accepted manuscript if accessible."
+    }
+  },
+  "additional": [
+    {
+      "id": "gepa2025",
+      "title": "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning",
+      "kind": "pdf",
+      "collection": "engineering",
+      "priority": "REF",
+      "landing_url": "https://arxiv.org/abs/2507.19457v2",
+      "urls": [
+        "https://arxiv.org/pdf/2507.19457v2"
+      ],
+      "kb_use": "Reflective prompt optimization; stage 7"
+    },
+    {
+      "id": "hyperagents2026",
+      "title": "Hyperagents",
+      "kind": "pdf",
+      "collection": "engineering",
+      "priority": "REF",
+      "landing_url": "https://arxiv.org/abs/2603.19461v2",
+      "urls": [
+        "https://arxiv.org/pdf/2603.19461v2"
+      ],
+      "kb_use": "Meta-level self-improvement; later controlled research"
+    },
+    {
+      "id": "angelopoulos2022conformal",
+      "title": "A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification",
+      "kind": "pdf",
+      "collection": "battery",
+      "priority": "P1",
+      "landing_url": "https://arxiv.org/abs/2107.07511v6",
+      "urls": [
+        "https://arxiv.org/pdf/2107.07511v6"
+      ],
+      "kb_use": "Prediction intervals, calibration and coverage assumptions; stage 4"
+    },
+    {
+      "id": "langgraph_agents",
+      "title": "LangGraph: Workflows and agents",
+      "kind": "html",
+      "collection": "engineering",
+      "landing_url": "https://docs.langchain.com/oss/python/langgraph/workflows-agents",
+      "urls": [
+        "https://docs.langchain.com/oss/python/langgraph/workflows-agents"
+      ]
+    },
+    {
+      "id": "langgraph_persistence",
+      "title": "LangGraph: Persistence",
+      "kind": "html",
+      "collection": "engineering",
+      "landing_url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+      "urls": [
+        "https://docs.langchain.com/oss/python/langgraph/persistence"
+      ]
+    },
+    {
+      "id": "langgraph_interrupts",
+      "title": "LangGraph: Interrupts",
+      "kind": "html",
+      "collection": "engineering",
+      "landing_url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+      "urls": [
+        "https://docs.langchain.com/oss/python/langgraph/interrupts"
+      ]
+    },
+    {
+      "id": "langgraph_time_travel",
+      "title": "LangGraph: Time travel",
+      "kind": "html",
+      "collection": "engineering",
+      "landing_url": "https://docs.langchain.com/oss/python/langgraph/use-time-travel",
+      "urls": [
+        "https://docs.langchain.com/oss/python/langgraph/use-time-travel"
+      ]
+    },
+    {
+      "id": "langgraph_streaming",
+      "title": "LangGraph: Streaming",
+      "kind": "html",
+      "collection": "engineering",
+      "landing_url": "https://docs.langchain.com/oss/python/langgraph/streaming",
+      "urls": [
+        "https://docs.langchain.com/oss/python/langgraph/streaming"
+      ]
+    },
+    {
+      "id": "codex_agent_loop",
+      "title": "OpenAI: Unrolling the Codex agent loop",
+      "kind": "html",
+      "collection": "engineering",
+      "landing_url": "https://openai.com/index/unrolling-the-codex-agent-loop/",
+      "urls": [
+        "https://openai.com/index/unrolling-the-codex-agent-loop/"
+      ]
+    },
+    {
+      "id": "deepseek_harness_readme",
+      "title": "DeepSeek Harness: README",
+      "kind": "markdown",
+      "collection": "engineering",
+      "landing_url": "https://github.com/deepseek-ai/deepseek-harness",
+      "urls": [
+        "https://raw.githubusercontent.com/deepseek-ai/deepseek-harness/master/README.md"
+      ]
+    },
+    {
+      "id": "deepseek_harness_architecture",
+      "title": "DeepSeek Harness: Architecture",
+      "kind": "markdown",
+      "collection": "engineering",
+      "landing_url": "https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/architecture.md",
+      "urls": [
+        "https://raw.githubusercontent.com/deepseek-ai/deepseek-harness/master/docs/architecture.md"
+      ]
+    },
+    {
+      "id": "anthropic_effective_agents",
+      "title": "Anthropic: Building effective agents",
+      "kind": "html",
+      "collection": "engineering",
+      "landing_url": "https://www.anthropic.com/research/building-effective-agents",
+      "urls": [
+        "https://www.anthropic.com/research/building-effective-agents"
+      ]
+    },
+    {
+      "id": "batteryml_readme",
+      "title": "BatteryML: README",
+      "kind": "markdown",
+      "collection": "battery",
+      "landing_url": "https://github.com/microsoft/BatteryML",
+      "urls": [
+        "https://raw.githubusercontent.com/microsoft/BatteryML/main/README.md"
+      ]
+    },
+    {
+      "id": "batteryml_requirements",
+      "title": "BatteryML: requirements.txt",
+      "kind": "text",
+      "collection": "engineering",
+      "landing_url": "https://github.com/microsoft/BatteryML/blob/main/requirements.txt",
+      "urls": [
+        "https://raw.githubusercontent.com/microsoft/BatteryML/main/requirements.txt"
+      ]
+    },
+    {
+      "id": "batteryml_matr_baseline",
+      "title": "BatteryML: MATR variance model baseline configuration",
+      "kind": "text",
+      "collection": "battery",
+      "landing_url": "https://github.com/microsoft/BatteryML/blob/main/configs/baselines/sklearn/variance_model/matr_1.yaml",
+      "urls": [
+        "https://raw.githubusercontent.com/microsoft/BatteryML/main/configs/baselines/sklearn/variance_model/matr_1.yaml"
+      ]
+    },
+    {
+      "id": "batterylife_readme",
+      "title": "BatteryLife: README",
+      "kind": "markdown",
+      "collection": "battery",
+      "landing_url": "https://github.com/Ruifeng-Tan/BatteryLife",
+      "urls": [
+        "https://raw.githubusercontent.com/Ruifeng-Tan/BatteryLife/main/README.md"
+      ]
+    },
+    {
+      "id": "deepseek_tool_calls",
+      "title": "DeepSeek API: Tool calls",
+      "kind": "html",
+      "collection": "engineering",
+      "landing_url": "https://api-docs.deepseek.com/guides/tool_calls",
+      "urls": [
+        "https://api-docs.deepseek.com/guides/tool_calls"
+      ]
+    },
+    {
+      "id": "deepseek_pricing",
+      "title": "DeepSeek API: Models and pricing",
+      "kind": "html",
+      "collection": "engineering",
+      "landing_url": "https://api-docs.deepseek.com/quick_start/pricing/",
+      "urls": [
+        "https://api-docs.deepseek.com/quick_start/pricing/"
+      ]
+    },
+    {
+      "id": "mcp_tools",
+      "title": "MCP: Server tools specification",
+      "kind": "html",
+      "collection": "engineering",
+      "landing_url": "https://modelcontextprotocol.io/specification/latest/server/tools",
+      "urls": [
+        "https://modelcontextprotocol.io/specification/latest/server/tools"
+      ]
+    },
+    {
+      "id": "docker_gpu",
+      "title": "Docker Desktop: GPU support",
+      "kind": "html",
+      "collection": "engineering",
+      "landing_url": "https://docs.docker.com/desktop/features/gpu/",
+      "urls": [
+        "https://docs.docker.com/desktop/features/gpu/"
+      ]
+    },
+    {
+      "id": "pytorch_blackwell",
+      "title": "PyTorch 2.7: Blackwell and CUDA support",
+      "kind": "html",
+      "collection": "engineering",
+      "landing_url": "https://pytorch.org/blog/pytorch-2-7/",
+      "urls": [
+        "https://pytorch.org/blog/pytorch-2-7/"
+      ]
+    },
+    {
+      "id": "sklearn_pitfalls",
+      "title": "Scikit-learn: Common pitfalls and recommended practices",
+      "kind": "html",
+      "collection": "battery",
+      "landing_url": "https://scikit-learn.org/stable/common_pitfalls.html",
+      "urls": [
+        "https://scikit-learn.org/stable/common_pitfalls.html"
+      ]
+    },
+    {
+      "id": "milvus_requirements",
+      "title": "Milvus: Standalone installation requirements",
+      "kind": "html",
+      "collection": "engineering",
+      "landing_url": "https://milvus.io/docs/prerequisite-docker.md",
+      "urls": [
+        "https://milvus.io/docs/prerequisite-docker.md"
+      ]
+    },
+    {
+      "id": "milvus_bm25",
+      "title": "Milvus: Full text search",
+      "kind": "html",
+      "collection": "engineering",
+      "landing_url": "https://milvus.io/docs/full_text_search_with_milvus.md",
+      "urls": [
+        "https://milvus.io/docs/full_text_search_with_milvus.md"
+      ]
+    },
+    {
+      "id": "mlflow_tracking",
+      "title": "MLflow: Experiment tracking",
+      "kind": "html",
+      "collection": "engineering",
+      "landing_url": "https://mlflow.org/docs/latest/ml/tracking/",
+      "urls": [
+        "https://mlflow.org/docs/latest/ml/tracking/"
+      ]
+    },
+    {
+      "id": "bge_m3_model_card",
+      "title": "BAAI bge-m3: Model card",
+      "kind": "markdown",
+      "collection": "engineering",
+      "landing_url": "https://huggingface.co/BAAI/bge-m3",
+      "urls": [
+        "https://huggingface.co/BAAI/bge-m3/raw/main/README.md"
+      ]
+    },
+    {
+      "id": "bge_reranker_model_card",
+      "title": "BAAI bge-reranker-v2-m3: Model card",
+      "kind": "markdown",
+      "collection": "engineering",
+      "landing_url": "https://huggingface.co/BAAI/bge-reranker-v2-m3",
+      "urls": [
+        "https://huggingface.co/BAAI/bge-reranker-v2-m3/raw/main/README.md"
+      ]
+    },
+    {
+      "id": "he2022dynvae_v1",
+      "title": "Detecting Electric Vehicle Battery Failure via Dynamic-VAE",
+      "kind": "pdf",
+      "collection": "battery",
+      "priority": "REF",
+      "landing_url": "https://arxiv.org/abs/2201.12358v1",
+      "urls": [
+        "https://arxiv.org/pdf/2201.12358v1"
+      ],
+      "version_note": "Earlier version retained to match the original supplied title; do not conflate with later revisions."
+    },
+    {
+      "id": "feng2024gpt4battery_v1",
+      "title": "GPT4Battery: An LLM-driven Framework for Adaptive State of Health Estimation of Raw Li-ion Batteries",
+      "kind": "pdf",
+      "collection": "battery",
+      "priority": "REF",
+      "landing_url": "https://arxiv.org/abs/2402.00068v1",
+      "urls": [
+        "https://arxiv.org/pdf/2402.00068v1"
+      ],
+      "version_note": "Earlier version retained to match the original supplied title; do not conflate with later revisions."
+    },
+    {
+      "id": "yang2025rdagent_v1",
+      "title": "R&D-Agent: Automating Data-Driven AI Solution Building Through LLM-Powered Automated Research, Development, and Evolution",
+      "kind": "pdf",
+      "collection": "engineering",
+      "priority": "REF",
+      "landing_url": "https://arxiv.org/abs/2505.14738v1",
+      "urls": [
+        "https://arxiv.org/pdf/2505.14738v1"
+      ],
+      "version_note": "Earlier version retained to match the original supplied title; do not conflate with later revisions."
+    }
+  ]
+}

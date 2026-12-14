@@ -1,0 +1,3 @@
+-r requirements-m3a.txt
+lightgbm==4.7.0
+shap==0.54.1

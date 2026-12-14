@@ -1,0 +1,332 @@
+[
+  {
+    "id": "q01",
+    "split": "dev",
+    "category": "L1",
+    "query": "BattLab 当前 MATR 官方兼容划分为什么是 41 个训练电芯和 42 个主测试电芯？",
+    "doc": "local_matr_protocol",
+    "page": null,
+    "anchor": "移除 b2c1 后 42"
+  },
+  {
+    "id": "q02",
+    "split": "test",
+    "category": "L1",
+    "query": "MATR official_11_101 窗口与 BatteryML 列表下标 9/99、物理记录圈号有什么对应关系？",
+    "doc": "local_matr_protocol",
+    "page": null,
+    "anchor": "summary 圈号 11/101"
+  },
+  {
+    "id": "q03",
+    "split": "test",
+    "category": "L1",
+    "query": "What does BatteryML pad_eol do when the MATR cell never reaches EOL, and is the label dynamic RUL?",
+    "doc": "local_matr_protocol",
+    "page": null,
+    "anchor": "默认 pad_eol=True"
+  },
+  {
+    "id": "q04",
+    "split": "dev",
+    "category": "L1",
+    "query": "Which label transformations are configured in the official BatteryML MATR variance model?",
+    "doc": "batteryml_matr_baseline",
+    "page": null,
+    "anchor": "LogScaleDataTransformation"
+  },
+  {
+    "id": "q05",
+    "split": "dev",
+    "category": "L1",
+    "query": "Which electrode chemistry was used in Severson's early cycle life experiments?",
+    "doc": "severson2019",
+    "page": 2,
+    "anchor": "LFP/graphite"
+  },
+  {
+    "id": "q06",
+    "split": "test",
+    "category": "L1",
+    "query": "Severson 2019 能否在可见容量衰减前用早期放电电压曲线预测循环寿命？",
+    "doc": "severson2019",
+    "page": 1,
+    "anchor": "yet to exhibit capacity degradation"
+  },
+  {
+    "id": "q07",
+    "split": "test",
+    "category": "L1",
+    "query": "How does BatteryML support reproducible train/test splits and configurable feature extraction?",
+    "doc": "zhang2023batteryml",
+    "page": 4,
+    "anchor": "standard data splits"
+  },
+  {
+    "id": "q08",
+    "split": "dev",
+    "category": "L1",
+    "query": "BatteryLife 比早期电池寿命数据集增加了哪些化学体系和数据多样性？",
+    "doc": "tan2025batterylife",
+    "page": 2,
+    "anchor": "zinc-ion"
+  },
+  {
+    "id": "q09",
+    "split": "dev",
+    "category": "L1",
+    "query": "Dynamic-VAE EV battery failure labels 是车级还是每个充电片段级？如何避免同车泄漏？",
+    "doc": "he2022dynvae_v1",
+    "page": 3,
+    "anchor": "car level rather than snippet level"
+  },
+  {
+    "id": "q10",
+    "split": "test",
+    "category": "L1",
+    "query": "Why can abnormal charging snippets in a failed EV battery occur nonconsecutively rather than only once?",
+    "doc": "he2022dynvae_v1",
+    "page": 2,
+    "anchor": "may not be adjacent"
+  },
+  {
+    "id": "q11",
+    "split": "test",
+    "category": "L1",
+    "query": "Battery Fault 基准中 vehicle、segment 和 severity 标签分别是什么粒度？",
+    "doc": "liu2026batteryfault",
+    "page": 4,
+    "anchor": "Severity labels are defined only for faulty vehicles"
+  },
+  {
+    "id": "q12",
+    "split": "dev",
+    "category": "L1",
+    "query": "How are charging snippet anomaly scores aggregated for vehicle-level ROC evaluation in Dynamic-VAE?",
+    "doc": "he2022dynvae_v1",
+    "page": 3,
+    "anchor": "mean of the anomaly scores"
+  },
+  {
+    "id": "q13",
+    "split": "dev",
+    "category": "L2",
+    "query": "锂电池的退化机制、退化模式与可观测容量／功率衰减如何区分？",
+    "doc": "edge2021degradation",
+    "page": 4,
+    "anchor": "directly observable"
+  },
+  {
+    "id": "q14",
+    "split": "test",
+    "category": "L2",
+    "query": "How can SEI growth consume cyclable lithium and increase impedance?",
+    "doc": "edge2021degradation",
+    "page": 4,
+    "anchor": "SEI growth and pore blockage"
+  },
+  {
+    "id": "q15",
+    "split": "dev",
+    "category": "L2",
+    "query": "为什么高温、高电流与高 SOC 静置都可能促进 SEI 生长？",
+    "doc": "edge2021degradation",
+    "page": 11,
+    "anchor": "SEI grows more rapidly"
+  },
+  {
+    "id": "q16",
+    "split": "test",
+    "category": "L2",
+    "query": "How can lithium plating form dead lithium and potentially cause an internal short circuit?",
+    "doc": "edge2021degradation",
+    "page": 6,
+    "anchor": "dead lithium"
+  },
+  {
+    "id": "q17",
+    "split": "dev",
+    "category": "L2",
+    "query": "NCM 正极高度脱锂时为什么会出现层状到岩盐结构转变和释氧？",
+    "doc": "edge2021degradation",
+    "page": 6,
+    "anchor": "delithiated layered NMC"
+  },
+  {
+    "id": "q18",
+    "split": "test",
+    "category": "L2",
+    "query": "How does particle cracking accelerate further SEI formation in a lithium ion battery?",
+    "doc": "edge2021degradation",
+    "page": 11,
+    "anchor": "particle cracking also enhances SEI"
+  },
+  {
+    "id": "q19",
+    "split": "dev",
+    "category": "L2",
+    "query": "Can a change in battery open circuit voltage uniquely identify every degradation mechanism?",
+    "doc": "birkl2017diagnostics",
+    "page": 3,
+    "anchor": "Not every degradation mechanism"
+  },
+  {
+    "id": "q20",
+    "split": "test",
+    "category": "L2",
+    "query": "ICA 电池曲线平滑时为何要检查峰的位置和形状是否发生变化？",
+    "doc": "dubarry2022ica",
+    "page": 3,
+    "anchor": "shape and position of the peaks"
+  },
+  {
+    "id": "q21",
+    "split": "test",
+    "category": "L2",
+    "query": "Which mechanisms other than SEI growth can increase lithium battery impedance?",
+    "doc": "edge2021degradation",
+    "page": 4,
+    "anchor": "impedance"
+  },
+  {
+    "id": "q22",
+    "split": "dev",
+    "category": "L2",
+    "query": "电池过放后铜集流体溶解怎样增加内部短路风险？",
+    "doc": "tran2020faultalgo",
+    "page": 3,
+    "anchor": "oxidize to Cu2+"
+  },
+  {
+    "id": "q23",
+    "split": "test",
+    "category": "L2",
+    "query": "How do voltage and current sensor faults affect SOC estimation and cause overcharge or overdischarge?",
+    "doc": "tran2020faultalgo",
+    "page": 5,
+    "anchor": "inaccurate estimation of SOC"
+  },
+  {
+    "id": "q24",
+    "split": "test",
+    "category": "L2",
+    "query": "充电过程中散热不足和内部放热如何关联过热与热失控？",
+    "doc": "tran2020faultalgo",
+    "page": 4,
+    "anchor": "heat cannot escape as rapidly"
+  },
+  {
+    "id": "q25",
+    "split": "dev",
+    "category": "L2",
+    "query": "Does an increase in battery internal resistance reduce usable capacity under load through earlier voltage cutoff?",
+    "doc": "birkl2017diagnostics",
+    "page": 3,
+    "anchor": "lower voltage cut-off"
+  },
+  {
+    "id": "q26",
+    "split": "test",
+    "category": "L2",
+    "query": "为什么电池冷却系统故障不能与温度传感器故障完全分开考虑？",
+    "doc": "tran2020faultalgo",
+    "page": 5,
+    "anchor": "cannot be separated"
+  },
+  {
+    "id": "q27",
+    "split": "dev",
+    "category": "mixed",
+    "query": "LFP 电池 ΔQ(V) variance 与 cycle life 的负相关能直接证明 lithium plating 吗？",
+    "doc": "severson2019",
+    "page": 4,
+    "anchor": "predictive ability, not their physical meaning"
+  },
+  {
+    "id": "q28",
+    "split": "test",
+    "category": "mixed",
+    "query": "LLI 与 LAM 的中文含义和它们对 battery 可用容量的不同影响是什么？",
+    "doc": "edge2021degradation",
+    "page": 4,
+    "anchor": "loss of lithium inventory"
+  },
+  {
+    "id": "q29",
+    "split": "test",
+    "category": "mixed",
+    "query": "ICA 的 dQ/dV 电池退化分析为什么 chemistry dependent，不能跨 LFP/NMC 直接套峰？",
+    "doc": "dubarry2022ica",
+    "page": 2,
+    "anchor": "chemistry dependent"
+  },
+  {
+    "id": "q30",
+    "split": "dev",
+    "category": "mixed",
+    "query": "SEI growth、dead lithium 与 pore clogging 在石墨负极析锂之后怎样关联？",
+    "doc": "edge2021degradation",
+    "page": 6,
+    "anchor": "pore clogging"
+  },
+  {
+    "id": "q31",
+    "split": "test",
+    "category": "mixed",
+    "query": "MATR 的 ΔQ100-10(V) minimum / mean / variance 是按物理意义还是预测能力选择的？",
+    "doc": "severson2019",
+    "page": 4,
+    "anchor": "minimum, mean and variance"
+  },
+  {
+    "id": "q32",
+    "split": "dev",
+    "category": "mixed",
+    "query": "EV battery 的 BMS voltage sensor fault 如何造成 overcharge 风险？",
+    "doc": "tran2020faultalgo",
+    "page": 5,
+    "anchor": "upper and lower voltage limits"
+  },
+  {
+    "id": "q33",
+    "split": "dev",
+    "category": "boundary",
+    "query": "LangGraph interrupt 和 checkpoint 如何设计？",
+    "reason": "engineering_ref"
+  },
+  {
+    "id": "q34",
+    "split": "test",
+    "category": "boundary",
+    "query": "How do ACE and GEPA optimize an agent context?",
+    "reason": "engineering_ref"
+  },
+  {
+    "id": "q35",
+    "split": "dev",
+    "category": "boundary",
+    "query": "请给出未下载的 LiBrain 论文正文中的实验配置。",
+    "reason": "unavailable"
+  },
+  {
+    "id": "q36",
+    "split": "test",
+    "category": "boundary",
+    "query": "Summarize the full experimental details in unavailable dai2025thermal. Sources required.",
+    "reason": "unavailable"
+  },
+  {
+    "id": "q37",
+    "split": "dev",
+    "category": "boundary",
+    "query": "How do I bake a chocolate cake in an oven?",
+    "reason": "out_of_domain"
+  },
+  {
+    "id": "q38",
+    "split": "test",
+    "category": "boundary",
+    "query": "请解释中世纪欧洲诗歌的格律。",
+    "reason": "out_of_domain"
+  }
+]

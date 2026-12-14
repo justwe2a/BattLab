@@ -1,0 +1,2 @@
+-r requirements-m2b.txt
+jieba==0.42.1

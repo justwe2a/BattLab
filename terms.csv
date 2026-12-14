@@ -1,0 +1,69 @@
+zh,en,abbr,category,synonyms,note
+健康状态,State of Health,SOH,state,"电池健康度;健康度",常以当前可用容量与初始容量之比表示
+荷电状态,State of Charge,SOC,state,"剩余电量",当前可用电量占可用总容量的比例
+剩余使用寿命,Remaining Useful Life,RUL,state,"剩余寿命",从当前时刻到寿命终点还能经历的循环数或时间
+寿命终点,End of Life,EOL,state,"寿命终止",常用口径为容量衰减到初始值的 80%
+循环寿命,Cycle Life,,state,"循环次数寿命",达到寿命终点时经历的充放电循环数
+日历老化,Calendar Aging,,aging,"存储老化",静置存储期间发生的老化
+循环老化,Cycle Aging,,aging,,充放电循环引起的老化
+容量衰减,Capacity Fade,,aging,"容量衰退;容量损失",可用容量随老化下降
+功率衰减,Power Fade,,aging,,内阻升高导致可输出功率下降
+内阻,Internal Resistance,IR,measurement,"直流内阻;欧姆内阻",内阻上升是老化与故障的重要指标
+开路电压,Open Circuit Voltage,OCV,measurement,"静置电压",电池静置平衡后的端电压
+电化学阻抗谱,Electrochemical Impedance Spectroscopy,EIS,measurement,"阻抗谱",不同频率下的阻抗响应
+增量容量分析,Incremental Capacity Analysis,ICA,method,"dQ/dV 分析;IC 曲线",用 dQ/dV 曲线峰位变化识别退化模式
+差分电压分析,Differential Voltage Analysis,DVA,method,"dV/dQ 分析",用 dV/dQ 曲线识别退化模式
+弛豫电压,Relaxation Voltage,,measurement,"静置弛豫",充电结束后静置阶段的电压变化曲线
+恒流,Constant Current,CC,protocol,,恒流充放电阶段
+恒压,Constant Voltage,CV,protocol,,恒压充电阶段
+充放电倍率,C-rate,,protocol,"倍率",电流相对额定容量的倍数，1C 表示一小时充满或放完
+放电深度,Depth of Discharge,DOD,protocol,,一次放电释放的容量占比
+快充,Fast Charging,,protocol,"快速充电",高倍率充电，容易诱发析锂
+充放电协议,Charge/Discharge Protocol,,protocol,"工况;循环制度",循环测试中采用的电流、电压、温度设置
+库仑效率,Coulombic Efficiency,CE,measurement,,放电容量与充电容量之比
+固体电解质界面膜,Solid Electrolyte Interphase,SEI,mechanism,"SEI 膜",负极表面钝化膜，其生长消耗活性锂
+析锂,Lithium Plating,,mechanism,"锂沉积;镀锂",锂金属在负极表面析出，低温和快充时易发生
+锂枝晶,Lithium Dendrite,,mechanism,"枝晶",析锂进一步生长形成的枝状结构，可能刺穿隔膜
+活性锂损失,Loss of Lithium Inventory,LLI,degradation-mode,"可循环锂损失",退化模式之一
+活性材料损失,Loss of Active Material,LAM,degradation-mode,"LAM_NE;LAM_PE",正极或负极活性材料损失
+颗粒开裂,Particle Cracking,,mechanism,,电极颗粒机械应力导致开裂
+电解液分解,Electrolyte Decomposition,,mechanism,,副反应消耗电解液并产气
+过渡金属溶出,Transition Metal Dissolution,,mechanism,,正极金属离子溶出并迁移到负极
+内短路,Internal Short Circuit,ISC,fault,"内部短路;微短路",正负极在电池内部发生电子通路
+外短路,External Short Circuit,ESC,fault,"外部短路",
+热失控,Thermal Runaway,TR,fault,,自加速放热反应导致温度和压力急剧上升
+热扩散,Thermal Propagation,TRP,fault,"热蔓延",热失控从单体向相邻单体传播
+过充,Overcharge,,fault,"过充电",
+过放,Overdischarge,,fault,"过放电",
+自放电,Self-Discharge,SD,fault,"自放电异常",CH-BatteryGen 的故障标签之一
+高内阻,High Resistance,,fault,,CH-BatteryGen 的故障标签之一
+低容量,Low Capacity,,fault,,CH-BatteryGen 的故障标签之一
+一致性,Cell Inconsistency,,fault,"不一致性;单体差异",电池包内单体间电压、容量、温度差异
+传感器故障,Sensor Fault,,fault,,电压、电流或温度传感器失效
+电池管理系统,Battery Management System,BMS,system,,
+电池包,Battery Pack,,system,"电池组",
+单体,Cell,,system,"电芯;单体电池",
+磷酸铁锂,Lithium Iron Phosphate,LFP,chemistry,"LiFePO4",
+三元镍钴锰,Nickel Manganese Cobalt Oxide,NCM,chemistry,"NMC;三元",
+镍钴铝,Nickel Cobalt Aluminum Oxide,NCA,chemistry,,
+钛酸锂,Lithium Titanate,LTO,chemistry,,
+钴酸锂,Lithium Cobalt Oxide,LCO,chemistry,,
+钠离子电池,Sodium-ion Battery,SIB,chemistry,"Na-ion",
+锌离子电池,Zinc-ion Battery,,chemistry,"Zn-ion",
+18650 电池,18650 Cell,,format,"圆柱电池",
+软包电池,Pouch Cell,,format,,
+早期寿命预测,Early Life Prediction,,task,"早期预测",只用前若干圈数据预测寿命
+故障检测,Fault Detection,,task,"异常检测",判断是否异常
+故障诊断,Fault Diagnosis,,task,,判断故障类型与原因
+故障分级,Fault Grading,,task,"严重度分级",判断故障严重程度
+预测与健康管理,Prognostics and Health Management,PHM,task,,
+数据泄漏,Data Leakage,,ml,"信息泄漏",测试信息进入训练过程；电池数据需按单体或车辆划分
+留一电池交叉验证,Leave-One-Battery-Out,LOBO,ml,,每次留出一个电池做测试
+物理信息神经网络,Physics-Informed Neural Network,PINN,ml,,
+高斯过程回归,Gaussian Process Regression,GPR,ml,,
+SHAP 值,SHapley Additive exPlanations,SHAP,ml,,特征归因方法
+均方根误差,Root Mean Square Error,RMSE,metric,,
+平均绝对百分比误差,Mean Absolute Percentage Error,MAPE,metric,,
+受试者工作特征曲线下面积,Area Under ROC Curve,AUROC,metric,"AUC",
+等效电路模型,Equivalent Circuit Model,ECM,model,,
+电化学模型,Electrochemical Model,EM,model,"P2D 模型;DFN 模型",

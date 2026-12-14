@@ -1,0 +1,15 @@
+{
+  "thresholds": {
+    "bm25": 0.0,
+    "dense": 0.45,
+    "hybrid": 0.0,
+    "hybrid_rerank": -3.041259765625
+  },
+  "calibrated_split": "dev",
+  "method": "midpoint of observed separated positive/negative top-score ranges",
+  "positive_count": 15,
+  "negative_count": 1,
+  "min_positive": -0.49267578125,
+  "max_negative": -5.58984375,
+  "note": "Small dev-set engineering threshold, not a calibrated probability or safety guarantee."
+}
